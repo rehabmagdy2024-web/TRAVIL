@@ -1,0 +1,221 @@
+body {
+      margin: 0;
+      padding: 0;
+       overflow-x: hidden;
+      background-size: cover;
+      background-position: center;
+      font-family: Arial, sans-serif;
+      
+    }
+   
+    .navbar{
+      background-color: #170e3d;
+    }
+header.navbar{
+    position:fixed !important;
+ }
+ .navbar-toggler{
+    color:  #e0dcdc !important;
+ }
+ /* icon */
+ .navbar-toggler-icon{                
+    background-color: white;
+    border-color: aliceblue;
+ }
+ .nav-link{
+    color: rgb(217, 205, 205) !important;  
+    font-size: medium;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    margin-right: 28PX;
+}
+.nav-link:hover {
+    color: #9fb8e5 !important; 
+    /* background-color: #efe8e8;  */
+   border-bottom:2px solid rgb(96, 125, 202)  !important; 
+}
+section {
+  padding-top: 80px;  
+}
+.home {
+    margin-top:1px;  
+  
+}
+/* box */
+ .btn button {
+    color: #d7d3d4;
+      padding: 10px 17px;
+      border: 1px solid white;
+      background: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn button:hover {
+      background-color: #051c47;
+      color: rgb(221, 225, 231);
+    }
+ 
+
+
+
+   .advantages {
+  background: #fff;
+}
+
+.advantages h2 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: bold;
+}
+
+.adv-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.adv-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.15);
+}
+
+.adv-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.adv-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.adv-card h3:hover{
+  font-weight: bolder;
+  color: #092c6d;
+}
+
+.adv-card p {
+  font-size: 14px;
+  color: #0d0b0b;
+  min-height: 60px;
+}
+
+.adv-card button {
+  /* background: #dfe6e6; */
+  border: none;
+  color: #070505;
+  padding: 8px 18px;
+  border-radius: 5px;
+  /* transition: background 0.3s ease; */
+}
+
+.adv-card button:hover {
+  background: #050505;
+  color: #e0dcdc;
+}
+
+/* علشان يظبط على الموبايل */
+@media (max-width: 767px) {
+  .adv-card img {
+    height: 220px;
+  }
+}
+
+
+    .card button:hover {
+      background-color: #000;
+      color: white;
+    }
+
+   .cd:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  }
+
+    /* features */
+     .features-section {
+      background-color: #2196F3; /* اللون الأزرق */
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .features-section h2 {
+      font-size: 28px;
+      margin-bottom: 50px;
+      position: relative;
+    }
+
+    .features {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .feature-box {
+      width: 250px;
+      padding: 20px;
+    }
+
+    .feature-icon {
+      background-color: white;
+      color: #2196F3;
+      border-radius: 15px;
+      font-size: 40px;
+      width: 70px;
+      height: 70px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0 auto 20px;
+    }
+
+    .feature-title {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .feature-desc {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .features {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+    .testimonials {
+  background: #fff;
+}
+
+.testimonial-card {
+  background: #fff;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-10px);
+}
+
+.stars {
+  color: orange;
+  font-size: 20px;
+}
+
+   /* contact */
+   .crad-registration .select-input.form-control[readonly]:not([disabled]) {    
+font-size: 1rem;
+line-height: 2.15;
+padding-left: .75em;
+padding-right: .75em;
+}
+.crad-registration .select-arrow {
+top: 13px;
+}
